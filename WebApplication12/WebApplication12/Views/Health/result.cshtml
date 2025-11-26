@@ -1,0 +1,14 @@
+﻿
+@{
+    ViewBag.Title = "result";
+}   var patient = ViewBag.Patient;
+    var doctor = ViewBag.Doctor;
+    var report = ViewBag.Report;
+
+<h2>result</h2>
+
+<p><b>Patient Name:</b> @patient.Name</p>
+<p><b>Doctor Name:</b> @doctor.Name</p>
+<p><b>BP:</b> @report.BP</p>
+<p><b>Sugar:</b> @report.Sugar</p>
+<p><b>Diagnosis Result:</b> @report.Result</p>

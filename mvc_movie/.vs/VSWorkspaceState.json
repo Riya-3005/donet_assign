@@ -1,0 +1,12 @@
+{
+  "ExpandedNodes": [
+    "",
+    "\\mvc_movie",
+    "\\mvc_movie\\Controllers",
+    "\\mvc_movie\\Models",
+    "\\mvc_movie\\Views",
+    "\\mvc_movie\\Views\\Home"
+  ],
+  "SelectedNode": "\\mvc_movie\\Views\\Home\\BookingDetails.cshtml",
+  "PreviewInSolutionExplorer": false
+}

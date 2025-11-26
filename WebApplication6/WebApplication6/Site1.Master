@@ -1,0 +1,25 @@
+﻿<%@ Master Language="C#" AutoEventWireup="true" CodeBehind="Site1.master.cs" Inherits="WebApplication6.Site1" %>
+
+<!DOCTYPE html>
+
+<html>
+<head runat="server">
+    <title></title>
+    <asp:ContentPlaceHolder ID="head" runat="server">
+    </asp:ContentPlaceHolder>
+</head>
+<body>
+    <form id="form1" runat="server">
+        <div>
+            <img <img src="logo.png" alt="Logo" style="height:50px; vertical-align:middle;" /> />
+            <h2> ABC University</h2>
+            <a href="page1.aspx">HOME</a>
+            <a href="#">About</a>
+            <a href="#">contact</a>
+            <asp:ContentPlaceHolder ID="ContentPlaceHolder1" runat="server">
+            </asp:ContentPlaceHolder>
+            @2025 ABC University | contact:abc@university.com
+        </div>
+    </form>
+</body>
+</html>

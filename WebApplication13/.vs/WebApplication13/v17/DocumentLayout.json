@@ -1,0 +1,101 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\sem-3\\.net\\WebApplication13\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{32F9446C-F41E-439F-9808-1B38C1FCC6F1}|WebApplication13\\WebApplication13.csproj|d:\\sem-3\\.net\\webapplication13\\webapplication13\\default.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{32F9446C-F41E-439F-9808-1B38C1FCC6F1}|WebApplication13\\WebApplication13.csproj|solutionrelative:webapplication13\\default.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{32F9446C-F41E-439F-9808-1B38C1FCC6F1}|WebApplication13\\WebApplication13.csproj|D:\\sem-3\\.net\\WebApplication13\\webapplication13\\default.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{32F9446C-F41E-439F-9808-1B38C1FCC6F1}|WebApplication13\\WebApplication13.csproj|solutionrelative:webapplication13\\default.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{32F9446C-F41E-439F-9808-1B38C1FCC6F1}|WebApplication13\\WebApplication13.csproj|D:\\sem-3\\.net\\WebApplication13\\webapplication13\\app_code\\cartitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{32F9446C-F41E-439F-9808-1B38C1FCC6F1}|WebApplication13\\WebApplication13.csproj|solutionrelative:webapplication13\\app_code\\cartitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{32F9446C-F41E-439F-9808-1B38C1FCC6F1}|WebApplication13\\WebApplication13.csproj|D:\\sem-3\\.net\\WebApplication13\\webapplication13\\app_code\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{32F9446C-F41E-439F-9808-1B38C1FCC6F1}|WebApplication13\\WebApplication13.csproj|solutionrelative:webapplication13\\app_code\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{40ea2e6b-2121-4bb8-a43e-c83c04b51041}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Default.aspx",
+              "DocumentMoniker": "D:\\sem-3\\.net\\WebApplication13\\WebApplication13\\Default.aspx",
+              "RelativeDocumentMoniker": "WebApplication13\\Default.aspx",
+              "ToolTip": "D:\\sem-3\\.net\\WebApplication13\\WebApplication13\\Default.aspx",
+              "RelativeToolTip": "WebApplication13\\Default.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-10-27T09:51:47.633Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Default.aspx.cs",
+              "DocumentMoniker": "D:\\sem-3\\.net\\WebApplication13\\WebApplication13\\Default.aspx.cs",
+              "RelativeDocumentMoniker": "WebApplication13\\Default.aspx.cs",
+              "ToolTip": "D:\\sem-3\\.net\\WebApplication13\\WebApplication13\\Default.aspx.cs",
+              "RelativeToolTip": "WebApplication13\\Default.aspx.cs",
+              "ViewState": "AgIAAGQAAAAAAAAAAAAUwG4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-27T10:10:05.036Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "CartItem.cs",
+              "DocumentMoniker": "D:\\sem-3\\.net\\WebApplication13\\WebApplication13\\App_Code\\CartItem.cs",
+              "RelativeDocumentMoniker": "WebApplication13\\App_Code\\CartItem.cs",
+              "ToolTip": "D:\\sem-3\\.net\\WebApplication13\\WebApplication13\\App_Code\\CartItem.cs",
+              "RelativeToolTip": "WebApplication13\\App_Code\\CartItem.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-27T09:49:00.178Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Product.cs",
+              "DocumentMoniker": "D:\\sem-3\\.net\\WebApplication13\\WebApplication13\\App_Code\\Product.cs",
+              "RelativeDocumentMoniker": "WebApplication13\\App_Code\\Product.cs",
+              "ToolTip": "D:\\sem-3\\.net\\WebApplication13\\WebApplication13\\App_Code\\Product.cs",
+              "RelativeToolTip": "WebApplication13\\App_Code\\Product.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-27T09:47:28.303Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

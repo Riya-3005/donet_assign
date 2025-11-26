@@ -1,0 +1,22 @@
+﻿
+@{
+    ViewBag.Title = "BookingDetails";
+}
+@model mvc_movie.Models.Movie
+
+<h2>student result</h2>
+
+<p><b>roll no:</b> @Model.student.rollno</p>
+<p><b>name:</b> @Model.student.name</p>
+<p><b>contact no:</b> @Model.student.contactno</p>
+
+<p><b>sub1 marks:</b> @Model.marks.sub1_marks</p>
+<p><b>sub2 marks:</b> @Model.marks.sub2_marks</p>
+<p><b>sub3 marks:</b> @Model.marks.sub3_marks</p>
+
+<p><b>Total Amount:</b> @Model.marks.total</p>
+<p><b>Percentage:</b> @Model.Marks.Percentage.ToString("0.00")%</p>
+<p><b>Result:</b> @Model.Marks.Result</p>
+
+<br />
+<a href="@Url.Action("EnterMarks","Student")">Enter Another Student</a>

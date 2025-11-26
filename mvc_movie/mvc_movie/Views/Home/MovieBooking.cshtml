@@ -1,0 +1,46 @@
+﻿@model mvc_movie.Models.Movie
+
+<h2>MovieBooking</h2>
+
+@using (Html.BeginForm())
+{
+<div>
+    <label>Roll No:</label>
+    @Html.TextBoxFor(m => m.Student.RollNo)
+    @Html.ValidationMessageFor(m => m.Student.RollNo)
+</div>
+
+<div>
+    <label>Name:</label>
+    @Html.TextBoxFor(m => m.Student.Name)
+    @Html.ValidationMessageFor(m => m.Student.Name)
+</div>
+
+<div>
+    <label>Contact No:</label>
+    @Html.TextBoxFor(m => m.Student.ContactNo)
+    @Html.ValidationMessageFor(m => m.Student.ContactNo)
+</div>
+
+<div>
+    <label>Sub1 Marks:</label>
+    @Html.TextBoxFor(m => m.Marks.Sub1_Marks)
+    @Html.ValidationMessageFor(m => m.Marks.Sub1_Marks)
+</div>
+
+<div>
+    <label>Sub2 Marks:</label>
+    @Html.TextBoxFor(m => m.Marks.Sub2_Marks)
+    @Html.ValidationMessageFor(m => m.Marks.Sub2_Marks)
+</div>
+
+<div>
+    <label>Sub3 Marks:</label>
+    @Html.TextBoxFor(m => m.Marks.Sub3_Marks)
+    @Html.ValidationMessageFor(m => m.Marks.Sub3_Marks)
+</div>
+
+<br />
+<input type="submit" value="Book Ticket" />
+
+}

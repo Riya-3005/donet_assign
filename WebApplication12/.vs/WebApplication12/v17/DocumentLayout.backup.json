@@ -1,0 +1,138 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\sem-3\\.net\\WebApplication12\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{BDC457C1-8B09-45B3-BD76-AF7B36A40AE4}|WebApplication12\\WebApplication12.csproj|d:\\sem-3\\.net\\webapplication12\\webapplication12\\views\\health\\result.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{BDC457C1-8B09-45B3-BD76-AF7B36A40AE4}|WebApplication12\\WebApplication12.csproj|solutionrelative:webapplication12\\views\\health\\result.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BDC457C1-8B09-45B3-BD76-AF7B36A40AE4}|WebApplication12\\WebApplication12.csproj|d:\\sem-3\\.net\\webapplication12\\webapplication12\\views\\health\\input.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{BDC457C1-8B09-45B3-BD76-AF7B36A40AE4}|WebApplication12\\WebApplication12.csproj|solutionrelative:webapplication12\\views\\health\\input.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BDC457C1-8B09-45B3-BD76-AF7B36A40AE4}|WebApplication12\\WebApplication12.csproj|d:\\sem-3\\.net\\webapplication12\\webapplication12\\models\\patient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BDC457C1-8B09-45B3-BD76-AF7B36A40AE4}|WebApplication12\\WebApplication12.csproj|solutionrelative:webapplication12\\models\\patient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BDC457C1-8B09-45B3-BD76-AF7B36A40AE4}|WebApplication12\\WebApplication12.csproj|d:\\sem-3\\.net\\webapplication12\\webapplication12\\controllers\\healthcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BDC457C1-8B09-45B3-BD76-AF7B36A40AE4}|WebApplication12\\WebApplication12.csproj|solutionrelative:webapplication12\\controllers\\healthcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BDC457C1-8B09-45B3-BD76-AF7B36A40AE4}|WebApplication12\\WebApplication12.csproj|d:\\sem-3\\.net\\webapplication12\\webapplication12\\models\\report.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BDC457C1-8B09-45B3-BD76-AF7B36A40AE4}|WebApplication12\\WebApplication12.csproj|solutionrelative:webapplication12\\models\\report.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BDC457C1-8B09-45B3-BD76-AF7B36A40AE4}|WebApplication12\\WebApplication12.csproj|d:\\sem-3\\.net\\webapplication12\\webapplication12\\models\\doctorcs.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BDC457C1-8B09-45B3-BD76-AF7B36A40AE4}|WebApplication12\\WebApplication12.csproj|solutionrelative:webapplication12\\models\\doctorcs.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{40ea2e6b-2121-4bb8-a43e-c83c04b51041}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "result.cshtml",
+              "DocumentMoniker": "D:\\sem-3\\.net\\WebApplication12\\WebApplication12\\Views\\Health\\result.cshtml",
+              "RelativeDocumentMoniker": "WebApplication12\\Views\\Health\\result.cshtml",
+              "ToolTip": "D:\\sem-3\\.net\\WebApplication12\\WebApplication12\\Views\\Health\\result.cshtml",
+              "RelativeToolTip": "WebApplication12\\Views\\Health\\result.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-25T08:14:35.235Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "input.cshtml",
+              "DocumentMoniker": "D:\\sem-3\\.net\\WebApplication12\\WebApplication12\\Views\\Health\\input.cshtml",
+              "RelativeDocumentMoniker": "WebApplication12\\Views\\Health\\input.cshtml",
+              "ToolTip": "D:\\sem-3\\.net\\WebApplication12\\WebApplication12\\Views\\Health\\input.cshtml",
+              "RelativeToolTip": "WebApplication12\\Views\\Health\\input.cshtml",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAABQAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-25T08:12:24.672Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "HealthController.cs",
+              "DocumentMoniker": "D:\\sem-3\\.net\\WebApplication12\\WebApplication12\\Controllers\\HealthController.cs",
+              "RelativeDocumentMoniker": "WebApplication12\\Controllers\\HealthController.cs",
+              "ToolTip": "D:\\sem-3\\.net\\WebApplication12\\WebApplication12\\Controllers\\HealthController.cs",
+              "RelativeToolTip": "WebApplication12\\Controllers\\HealthController.cs",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAowAsAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-25T08:07:48.184Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "report.cs",
+              "DocumentMoniker": "D:\\sem-3\\.net\\WebApplication12\\WebApplication12\\Models\\report.cs",
+              "RelativeDocumentMoniker": "WebApplication12\\Models\\report.cs",
+              "ToolTip": "D:\\sem-3\\.net\\WebApplication12\\WebApplication12\\Models\\report.cs",
+              "RelativeToolTip": "WebApplication12\\Models\\report.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-25T08:04:52.181Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "doctorcs.cs",
+              "DocumentMoniker": "D:\\sem-3\\.net\\WebApplication12\\WebApplication12\\Models\\doctorcs.cs",
+              "RelativeDocumentMoniker": "WebApplication12\\Models\\doctorcs.cs",
+              "ToolTip": "D:\\sem-3\\.net\\WebApplication12\\WebApplication12\\Models\\doctorcs.cs",
+              "RelativeToolTip": "WebApplication12\\Models\\doctorcs.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-25T08:03:18.348Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Patient.cs",
+              "DocumentMoniker": "D:\\sem-3\\.net\\WebApplication12\\WebApplication12\\Models\\Patient.cs",
+              "RelativeDocumentMoniker": "WebApplication12\\Models\\Patient.cs",
+              "ToolTip": "D:\\sem-3\\.net\\WebApplication12\\WebApplication12\\Models\\Patient.cs",
+              "RelativeToolTip": "WebApplication12\\Models\\Patient.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-25T08:01:03.223Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

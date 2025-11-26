@@ -1,0 +1,51 @@
+﻿
+@model MvcwebApplication.Models.Patient
+@{
+    ViewBag.Title = "input";
+}
+
+<h2>enter a details</h2>
+
+@using (Html.BeginForm())
+{
+    <h3>Patient Details</h3>
+    <div>
+        @Html.LabelFor(m => m.patientid)
+        @Html.TextBoxFor(m => m.patientid)
+    </div>
+    <div>
+        @Html.LabelFor(m => m.name)
+        @Html.TextBoxFor(m => m.name)
+    </div>
+    <div>
+        @Html.LabelFor(m => m.age)
+        @Html.TextBoxFor(m => m.age)
+    </div>
+
+    <h3>Doctor Details</h3>
+    <div>
+        <label>Doctor ID</label>
+        <input type="number" name="DoctorId" required />
+    </div>
+    <div>
+        <label>Doctor Name</label>
+        <input type="text" name="Name" required />
+    </div>
+    <div>
+        <label>Specialization</label>
+        <input type="text" name="Specialization" required />
+    </div>
+
+    <h3>Health Readings</h3>
+    <div>
+        <label>BP</label>
+        <input type="number" name="BP" required min="0" max="300" />
+    </div>
+    <div>
+        <label>Sugar</label>
+        <input type="number" name="Sugar" required min="0" max="300" />
+    </div>
+
+    <br />
+    <input type="submit" value="Submit" />
+}
